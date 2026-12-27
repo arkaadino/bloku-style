@@ -17,13 +17,13 @@ Skill ini berfokus pada **fundamental visual, proporsi rig, material, lighting, 
 Setelah repo ini di-publish ke GitHub:
 
 ```bash
-npx skills add <username>/bloku-style
+npx skills add arkaadino/bloku-style
 ```
 
 Atau install manual dengan `git clone`:
 
 ```bash
-git clone https://github.com/<username>/bloku-style
+git clone https://github.com/arkaadino/bloku-style
 ```
 
 Salin folder ini ke direktori skills agen yang kamu pakai (mis. `~/.claude/skills/bloku-style`, `~/.gemini/...`, atau langsung arahkan agen ke `SKILL.md`).
